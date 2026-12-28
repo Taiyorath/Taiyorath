@@ -44,6 +44,9 @@ def graphql_fetch():
     query($login: String!) {
       user(login: $login) {
         followers { totalCount }
+        publicReposAll: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) {
+          totalCount
+        }
         repositories(first: 100, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
           totalCount
           nodes {
@@ -89,11 +92,16 @@ def graphql_fetch():
     if "errors" in data:
         raise RuntimeError(str(data["errors"]))
     u = data["data"]["user"]
-    # Also fetch multi-year totals from jogruber so all-time matches profile history
-    all_time = None
+    today_str = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    curr_year = today_str[:4]
+    # Fetch multi-year history from jogruber for prior-year totals and streak continuity
+    cj_data = None
+    prior_years_total = 0
     try:
-        cj = http_get_json(f"https://github-contributions-api.jogruber.de/v4/{USERNAME}")
-        all_time = sum((cj.get("total") or {}).values())
+        cj_data = http_get_json(f"https://github-contributions-api.jogruber.de/v4/{USERNAME}")
+        for yr, val in (cj_data.get("total") or {}).items():
+            if str(yr) < curr_year:
+                prior_years_total += int(val)
     except Exception:
         pass
 
@@ -109,34 +117,36 @@ def graphql_fetch():
     days = []
     for w in u["contributionsCollection"]["contributionCalendar"]["weeks"]:
         for d in w["contributionDays"]:
-            days.append({
-                "date": d["date"],
-                "count": d["contributionCount"],
-                "level": lvl_map.get(d["contributionLevel"], 0),
-            })
+            if d["date"] <= today_str:
+                days.append({
+                    "date": d["date"],
+                    "count": d["contributionCount"],
+                    "level": lvl_map.get(d["contributionLevel"], 0),
+                })
     days.sort(key=lambda x: x["date"])
 
-    # Also merge earlier history if available for streak calculation
-    hist_days = days
-    try:
-        cj = http_get_json(f"https://github-contributions-api.jogruber.de/v4/{USERNAME}")
-        by_date = {d["date"]: d for d in cj.get("contributions", [])}
-        for d in days:
-            by_date[d["date"]] = d
-        hist_days = sorted(by_date.values(), key=lambda x: x["date"])
-    except Exception:
-        pass
+    # Merge earlier history (strictly <= today) for accurate streak & total active days
+    by_date = {}
+    if cj_data:
+        for d in cj_data.get("contributions", []):
+            if d["date"] <= today_str:
+                by_date[d["date"]] = d
+    for d in days:
+        by_date[d["date"]] = d
+    hist_days = sorted(by_date.values(), key=lambda x: x["date"])
 
     year_total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
+    curr_year_sum = sum(d["count"] for d in hist_days if d["date"].startswith(curr_year))
+    all_time = prior_years_total + max(curr_year_sum, year_total)
     commits = u["contributionsCollection"]["totalCommitContributions"] + u["contributionsCollection"]["restrictedContributionsCount"]
     return {
-        "public_repos": repos["totalCount"],
+        "public_repos": u["publicReposAll"]["totalCount"],
         "stars": stars,
         "followers": u["followers"]["totalCount"],
         "prs": u["pullRequests"]["totalCount"],
         "commits": commits,
         "year_contribs": year_total,
-        "all_time_contribs": max(all_time or 0, year_total),
+        "all_time_contribs": all_time,
         "lang_bytes": lang_bytes,
         "days_365": days[-365:],
         "hist_days": hist_days,
