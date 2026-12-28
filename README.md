@@ -84,103 +84,10 @@
 
 <div align="center">
 
-<!-- ROW 1: STATS + TOP LANGUAGES (verified live mirror) -->
-<p>
-  <img height="172" src="https://github-readme-stats-fast.vercel.app/api?username=Taiyorath&show_icons=true&bg_color=05060c&title_color=00f5ff&text_color=e6f7ff&icon_color=ff1e56&border_color=143a52&hide_border=false&include_all_commits=true&count_private=true" alt="Taiyorath GitHub Stats" />
-  <img height="172" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=Taiyorath&layout=compact&langs_count=8&bg_color=05060c&title_color=00f5ff&text_color=e6f7ff&border_color=143a52&hide_border=false" alt="Top Languages" />
-</p>
-
-<!-- ROW 2: STREAK STATS -->
-<p>
-  <img src="https://streak-stats.demolab.com?user=Taiyorath&background=05060C&border=143A52&stroke=00F5FF&ring=FF1E56&fire=FF1E56&currStreakLabel=00F5FF&sideLabels=A5D8E6&currStreakNum=F5FBFF&sideNums=F5FBFF&dates=9D4EDD" alt="GitHub Streak" />
-</p>
-
-<!-- ROW 3: SUMMARY DETAILS CARD -->
-<p>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Taiyorath&theme=tokyonight" width="88%" alt="Profile Summary Details" />
-</p>
-
-<!-- ROW 4: CONTRIBUTION ACTIVITY GRAPH -->
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Taiyorath&bg_color=05060c&color=00f5ff&line=ff1e56&point=f5fbff&area=true&area_color=9d4edd&hide_border=false&border_color=143a52&custom_title=Taiyorath%20%2F%2F%20Contribution%20Pulse" width="96%" alt="Activity Graph" />
-</p>
+<!-- UNIFIED AUTO-UPDATING COMBAT TELEMETRY HUD -->
+<img src="./assets/telemetry-hud.svg" width="100%" alt="Taiyorath — Unified Combat Telemetry Dashboard" />
 
 </div>
-
-<div align="center">
-  <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
-</div>
-
-<div align="center">
-
-<!-- LIVE NEON MECHA SNAKE -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake-mecha.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake-mecha.svg" width="98%" />
-</picture>
-
-<br /><br />
-
-<!-- 3D ISOMETRIC CONTRIBUTION GRAPH -->
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D Isometric Contribution Graph" />
-
-</div>
-
-<details>
-<summary><b>▸ Auto-Updating 3D Graph & Neon Mecha Snake Workflow (`.github/workflows/profile-3d.yml`)</b></summary>
-
-```yaml
-name: Generate 3D Contrib & Mecha Snake
-
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  build-3d-contrib:
-    name: Build 3D Isometric Contribution Graph
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: yoshi389111/github-profile-3d-contrib@0.7.1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-      - run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-3d-contrib/
-          git diff --cached --quiet || git commit -m "chore: update 3d contribution graphs"
-          git push
-
-  build-mecha-snake:
-    name: Build Neon Mecha Contribution Snake
-    runs-on: ubuntu-latest
-    steps:
-      - uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
-            dist/github-snake-mecha.svg?color_snake=#ff1e56&color_dots=#0d1321,#143a52,#0099aa,#9d4edd,#00f5ff
-      - uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
-
-</details>
 
 <div align="center">
   <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
