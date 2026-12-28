@@ -44,30 +44,6 @@
 
 </div>
 
-| Mission | Loadout / Stack | Intel | Live / Repo |
-| :--- | :--- | :--- | :---: |
-| **Zero-setup-ConfigLabs** | `K3s/k3d` · `Docker` · `FastAPI` · `React` | Ephemeral Kubernetes virtual labs Command Deck spinning up isolated Python, SQL, Data Science, MERN, Networking & Cybersecurity containers in the browser | [Live](https://zero-setup-frontend.vercel.app) · [Code](https://github.com/Taiyorath/Zero-setup-ConfigLabs) |
-| **profai-platform-Simple** | `Three.js` · `React` · `FastAPI` · `ChromaDB` | Autonomous 3D AI Professor with RAG textbook lectures, speech synthesis, AI Skill Gap Analyzer & CodeForge coding interview sandbox | [Live](https://profai-platform.vercel.app/) · [Code](https://github.com/Taiyorath/profai-platform-Simple) |
-| **PurePulse-AQI-Simple** | `TypeScript` · `TensorFlow.js` · `Groq AI` · `Leaflet` | Hyperlocal air quality & respiratory health platform with OpenWeather/Open-Meteo feeds, AI briefings, GIS hotspot maps & 3D toxicity avatars | [Live](https://pure-pulse-web-mkef.vercel.app/) · [Code](https://github.com/Taiyorath/PurePulse-AQI-Simple) |
-| **Solar-lib** | `Next.js` · `React Three Fiber` · `Web Audio` | Personal link library reimagined as an interactive 3D solar system | [Live](https://lib-lake.vercel.app) · [Code](https://github.com/Taiyorath/Solar-lib) |
-| **BDA-activity-Simple** ⭐ 2 | `Hadoop` · `Hive` · `Pig` · `Spark` · `FastAPI` | Road accident pattern analysis & GIS black-spot identification on a Big Data Analytics stack with React & Leaflet | [Live](https://bda-accident-analytics.vercel.app) · [Code](https://github.com/Taiyorath/BDA-activity-Simple) |
-| **AGRI-Fi** | `Python` · `JavaScript` · `MongoDB Atlas` | Agritech financial services platform with farmer Trust Score, parametric insurance, supply-chain finance & carbon credits | [Code](https://github.com/Taiyorath/AGRI-Fi) |
-| **Habit-tracker-0** | `JavaScript` · `CSS` · `HTML` | Clean, mobile-responsive dashboard for building daily streaks and tracking consistency | [Live](https://habit-tracker-0.vercel.app) · [Code](https://github.com/Taiyorath/Habit-tracker-0) |
-
-<details>
-<summary><b>▸ Expand Secondary Modules & R&D Lab</b></summary>
-<br />
-
-- **[SwiftML](https://github.com/Taiyorath/SwiftML)** — ML deployment platform & AI autoscaling hackathon prototypes (`Python` · `JavaScript` · `Docker`)
-- **[USSD-IVR](https://github.com/Taiyorath/USSD-IVR)** — Voice/IVR bridge integrating `Twilio` & `ngrok`
-- **[Creater-detection](https://github.com/Taiyorath/Creater-detection)** — Lunar/surface crater detection ML experimentation (`Jupyter Notebook` · `Python`)
-
-</details>
-
-<div align="center">
-  <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
-</div>
-
 <div align="center">
 
 <p><b>Languages & Core</b></p>
