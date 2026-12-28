@@ -173,19 +173,17 @@ motto:        "Ship ambitious systems with killer visual craft."
 
 <div align="center">
 
-<!-- LIVE SNAKE (already working on your existing `output` branch!) -->
-<!-- After adding .github/workflows/profile-3d.yml and running it once, swap to `github-snake-mecha.svg`! -->
+<!-- LIVE NEON MECHA SNAKE -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake-mecha.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake.svg" />
-  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake-dark.svg" width="98%" />
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Taiyorath/Taiyorath/output/github-snake-mecha.svg" width="98%" />
 </picture>
 
 <br /><br />
 
-<!-- UNCOMMENT AFTER RUNNING `.github/workflows/profile-3d.yml` ONCE:
+<!-- 3D ISOMETRIC CONTRIBUTION GRAPH -->
 <img src="./profile-3d-contrib/profile-night-rainbow.svg" width="96%" alt="3D Isometric Contribution Graph" />
--->
 
 </div>
 
