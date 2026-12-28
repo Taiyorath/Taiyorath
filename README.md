@@ -33,41 +33,15 @@
 
 </div>
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-
-```yaml
-unit:        "UNIT-01 // TAIYORATH"
-pilot:       "Likhith Mr"
-origin:      "MilkyWay"
-status:      "ONLINE — building & shipping"
-
-missions:
-  - "Ephemeral Kubernetes cloud lab decks (K3s/k3d + Docker)"
-  - "Autonomous 3D AI tutors & RAG voice pipelines"
-  - "Hyperlocal GIS / Big Data & respiratory health intelligence"
-  - "Interactive 3D WebGL worlds with React Three Fiber"
-
-arsenal_core: ["Python", "TypeScript", "JavaScript", "FastAPI", "React", "Next.js"]
-motto:        "Ship ambitious systems with killer visual craft."
-```
-
-- 🏗️ Architecting browser-native cloud sandboxes (`Zero-setup-ConfigLabs`)
-- 🤖 Wiring RAG, vector DBs & AI briefings into interactive apps (`profai-platform-Simple`, `PurePulse-AQI-Simple`, `SwiftML`)
-- 🌌 Turning everyday utilities into 3D spatial experiences (`Solar-lib`, Three.js / React Three Fiber)
-- 📊 Crunching real-world datasets with Hadoop, Hive, Pig, Spark & GIS (`BDA-activity-Simple`)
-- 📡 Hacking on Agritech fintech (`AGRI-Fi`), Twilio/ngrok IVR (`USSD-IVR`) & ML notebooks (`Creater-detection`)
-
-    </td>
-    <td width="42%" align="center" valign="middle">
-      <img src="./assets/mecha-core-3d.gif" width="320" alt="3D Rotating Cyber Mecha Core Reactor" />
-    </td>
-  </tr>
-</table>
-
 <div align="center">
-  <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
+
+<!-- UNIFIED PILOT DOSSIER + 3D CORE REACTOR HUD -->
+<img src="./assets/pilot-dossier-hud.gif" width="100%" alt="Taiyorath — Pilot Dossier and 3D Rotating Core Reactor" />
+
+<br /><br />
+
+<img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
+
 </div>
 
 | Mission | Loadout / Stack | Intel | Live / Repo |
