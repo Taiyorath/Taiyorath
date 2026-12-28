@@ -33,8 +33,6 @@
 
 </div>
 
-## ⚡ `01 // PILOT DOSSIER`
-
 <table>
   <tr>
     <td width="58%" valign="top">
@@ -72,8 +70,6 @@ motto:        "Ship ambitious systems with killer visual craft."
   <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
 </div>
 
-## 🚀 `02 // DEPLOYED MISSIONS`
-
 | Mission | Loadout / Stack | Intel | Live / Repo |
 | :--- | :--- | :--- | :---: |
 | **Zero-setup-ConfigLabs** | `K3s/k3d` · `Docker` · `FastAPI` · `React` | Ephemeral Kubernetes virtual labs Command Deck spinning up isolated Python, SQL, Data Science, MERN, Networking & Cybersecurity containers in the browser | [Live](https://zero-setup-frontend.vercel.app) · [Code](https://github.com/Taiyorath/Zero-setup-ConfigLabs) |
@@ -97,8 +93,6 @@ motto:        "Ship ambitious systems with killer visual craft."
 <div align="center">
   <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
 </div>
-
-## ⚔️ `03 // COMBAT ARSENAL`
 
 <div align="center">
 
@@ -138,8 +132,6 @@ motto:        "Ship ambitious systems with killer visual craft."
   <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
 </div>
 
-## 📊 `04 // COMBAT TELEMETRY`
-
 <div align="center">
 
 <!-- ROW 1: STATS + TOP LANGUAGES (verified live mirror) -->
@@ -168,8 +160,6 @@ motto:        "Ship ambitious systems with killer visual craft."
 <div align="center">
   <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
 </div>
-
-## 🧊 `05 // 3D CONTRIBUTION GRID & MECHA SNAKE`
 
 <div align="center">
 
@@ -245,8 +235,6 @@ jobs:
 <div align="center">
   <img src="./assets/katana-divider.gif" width="100%" alt="Katana Energy Divider" />
 </div>
-
-## 📡 `06 // OPEN COMMS`
 
 <div align="center">
 
